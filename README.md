@@ -42,7 +42,7 @@ InterviewIQ is a full-stack web application designed to help users prepare for t
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone <your-repo-link>
+git clone <https://github.com/aakriti-mishra/interviewiq-mern-stack.git>
 cd interviewIQ
 ```
 
